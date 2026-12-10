@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> University Registration System</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+        <img src = icon.png alt="University Icon" width = "50" height = "50">
+        <h1>University Registration System</h1>
+        <p>Student Academic Information Portal</p>
+        </div>
+    </header>
+
+
+<main>
+    <section id="studentSection">
+        <label for="studentSelection"> Select Student</label>
+        <select id="studentSelection">
+            <option value="s001"> Alice-s001</option>
+            <option value="s002"> Bob-s002</option>
+            <option value="s003"> Charlie-s003</option>
+            <option value="s004"> Diana-s004</option>
+        </select>
+
+        <button id="showStudentInfo" type="button"> Show Student Information</button>
+
+        <div id="studentInformation">
+            <!-- Student information will be displayed here -->
+        </div>
+    </section>
+
+    <section id="courseElegibility">
+        <h2>Course Eligibility</h2>
+        <label for="courseOptions">Select Course</label>
+        <select id="courseOptions">
+            <option value="CS101">CS101</option>
+            <option value="CS102">CS102</option>
+            <option value="CS201">CS201</option>
+            <option value="CS202">CS202</option>
+            <option value="CS301">CS301</option>
+            <option value="CS302">CS302</option>
+            <option value="CS303">CS303</option>
+            <option value="MATH101">MATH101</option>
+            <option value="MATH201">MATH201</option>
+            <option value="WEB101">WEB101</option>
+        </select>
+        <button id="checkEligibility" type="button"> Check Eligibility</button>
+
+        <p id="eligibilityResult">
+            <!-- eligibility results will be displayed here -->
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p> Sarah Ford - Programming Languages and Paradigms - Final Project</p>
+</footer>
+</body>
+</html>
